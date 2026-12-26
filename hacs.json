@@ -1,0 +1,7 @@
+{
+  "name": "BU iPad Charging Glass Card",
+  "render_readme": true,
+  "homeassistant": "2024.1.0",
+  "filename": "bu-ipad-charging-glass-card.js",
+  "content_in_root": false
+}
